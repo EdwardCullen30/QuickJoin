@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Camera/video icon representing quick meeting join -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M71,49.5V43c0,-1.65 -1.35,-3 -3,-3H38c-1.65,0 -3,1.35 -3,3v22c0,1.65 1.35,3 3,3h30c1.65,0 3,-1.35 3,-3v-6.5l8,8v-25l-8,8z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,55h-7v7h-6v-7h-7v-6h7v-7h6v7h7v6z"/>
+</vector>

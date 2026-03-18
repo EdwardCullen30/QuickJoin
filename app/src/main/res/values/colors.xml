@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#6264A7</color>
+    <color name="primary_dark">#464775</color>
+    <color name="primary_light">#8B8CC7</color>
+    <color name="secondary">#4F52B2</color>
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#F5F5F5</color>
+    <color name="text_primary">#1F1F1F</color>
+    <color name="text_secondary">#616161</color>
+    <color name="error">#B00020</color>
+    <color name="teams_purple">#6264A7</color>
+</resources>
